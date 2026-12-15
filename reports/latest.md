@@ -1,20 +1,20 @@
-# 🧬🍽️ DNADiet – Tagesreport 2026-12-13
+# 🧬🍽️ DNADiet – Tagesreport 2026-12-15
 
-*Profil:* `M1CQRX41L` · *Assembly:* GRCh38 · *Panel:* 29 SNPs · *Calls:* 29 (davon 17 niedrige Konfidenz) · *Serie:* Tag 139
+*Profil:* `M1CQRX41L` · *Assembly:* GRCh38 · *Panel:* 29 SNPs · *Calls:* 29 (davon 17 niedrige Konfidenz) · *Serie:* Tag 140
 
 ## 🥇 Gericht des Tages
 
-**Chickpea Vegetable Frittata**  ·  genetischer Fit **98/100** `██████████`  ·  Rang 2/14
+**Black Lentil and Olive Salad with Spiced Roasted Carrots and Sundried Tomato Hummus**  ·  genetischer Fit **89/100** `█████████░`  ·  Rang 4/14
 
 *Warum es zu deiner Genetik passt:* MTHFR (C677T): Reduzierte MTHFR-Aktivitaet profitiert von folatreichen Gerichten (Linsen, Kichererbsen, Spinat).; TCF7L2: Ballaststoffe daempfen die Blutzuckerantwort.
 
 ## 🔎 Fokus-Gen des Tages
 
-**CYP1A2** (rs762551) – Koffein-Metabolismus
+**TCF7L2** (rs7903146) – Blutzucker / Typ-2-Diabetes-Risiko
 
-- *Dein Genotyp:* `CC`
-- *Bedeutung:* CC – langsamer Abbau; hoehere Koffeinempfindlichkeit.
-- *Hintergrund:* A-Allel = schneller Koffein-Metabolismus; C-Allel = langsamer Metabolismus und hoehere Koffein-Sensitivitaet.
+- *Dein Genotyp:* `CT`
+- *Bedeutung:* CT – moderat erhoehtes T2D-Risiko.
+- *Hintergrund:* T = staerkstes haeufiges Risikoallel fuer Typ-2-Diabetes; profitiert von niedriger glykaemischer Last.
 - *Evidenz-Konfidenz:* hoch
 
 ## 📊 Gerichte-Ranking nach deiner Genetik
@@ -80,4 +80,4 @@ _Die Top-Gerichte passen bereits gut – keine Anpassungen noetig._
 ---
 > **Hinweis:** Diese Auswertung dient ausschliesslich Informations- und Bildungszwecken und ist **keine medizinische Beratung, Diagnose oder Therapieempfehlung**. Genvarianten sind nur ein Faktor unter vielen; Effekte sind meist klein und populationsabhaengig. Vor Aenderungen an Ernaehrung oder Supplementen bitte aerztlichen/ernaehrungsmedizinischen Rat einholen. Ein positiver Gentest ist keine Diagnose.
 
-<sub>Automatisch erzeugt vom DNADiet-Tracker am 2026-12-13.</sub>
+<sub>Automatisch erzeugt vom DNADiet-Tracker am 2026-12-15.</sub>

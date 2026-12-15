@@ -12,13 +12,13 @@ die 3 Dateien hochladen – am Ende schreibt das Notebook `genome/profile.json` 
 (kein lokales Git, nichts auf Drive). Der Tracker startet dann automatisch.
 
 <!-- DNADIET:START -->
-### 🧬 DNADiet – Tages-Dashboard (2026-12-13)
+### 🧬 DNADiet – Tages-Dashboard (2026-12-15)
 
-- **🥇 Gericht des Tages:** Chickpea Vegetable Frittata (Fit 98/100, Rang 2)
-- **🔎 Fokus-Gen:** CYP1A2 (rs762551) – Genotyp `CC`
+- **🥇 Gericht des Tages:** Black Lentil and Olive Salad with Spiced Roasted Carrots and Sundried Tomato Hummus (Fit 89/100, Rang 4)
+- **🔎 Fokus-Gen:** TCF7L2 (rs7903146) – Genotyp `CT`
 - **📊 Top-3 passende Gerichte:** Cauliflower Lentil Loaf (100), Chickpea Vegetable Frittata (98), Chickpea Stew (93)
 - **💊 DNA-spezifische Supplement-Hinweise:** 5
-- **📄 Vollstaendiger Report:** [reports/daily/2026-12-13.md](reports/daily/2026-12-13.md)
+- **📄 Vollstaendiger Report:** [reports/daily/2026-12-15.md](reports/daily/2026-12-15.md)
 
 <!-- DNADIET:END -->
 
